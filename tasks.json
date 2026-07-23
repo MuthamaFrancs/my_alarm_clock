@@ -1,0 +1,27 @@
+[
+  {
+    "text": "CS50P",
+    "duration": 60,
+    "completed": true
+  },
+  {
+    "text": "Campus Find",
+    "duration": 45,
+    "completed": false
+  },
+  {
+    "text": "TransiTrack",
+    "duration": 60,
+    "completed": false
+  },
+  {
+    "text": "Creation & Evolution",
+    "duration": 25,
+    "completed": false
+  },
+  {
+    "text": "Shabuya's Poster",
+    "duration": 90,
+    "completed": false
+  }
+]
